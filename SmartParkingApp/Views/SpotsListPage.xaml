@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartParkingApp.Views.SpotsListPage"
+             Title="Liste des places">
+
+    <CollectionView x:Name="SpotsCollectionView"
+                    Margin="10"
+                    VerticalScrollBarVisibility="Always">
+
+        <CollectionView.Header>
+            <VerticalStackLayout Padding="0,10,0,15">
+                <Label Text="Places enregistrées"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center" />
+            </VerticalStackLayout>
+        </CollectionView.Header>
+
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Frame Margin="0,5"
+                       Padding="10"
+                       BorderColor="LightGray">
+
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding Id, StringFormat='Place #{0}'}"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+
+                        <Label Text="{Binding Latitude, StringFormat='Latitude : {0}'}" />
+                        <Label Text="{Binding Longitude, StringFormat='Longitude : {0}'}" />
+                        <Label Text="{Binding TimeReported, StringFormat='Ajoutée le : {0:dd/MM/yyyy HH:mm}'}" />
+                        <Label Text="{Binding Distance, StringFormat='Distance : {0}'}" />
+
+                        <Button Text="Supprimer"
+                                Clicked="OnDeleteClicked"
+                                CommandParameter="{Binding Id}" />
+                    </VerticalStackLayout>
+
+                </Frame>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+
+    </CollectionView>
+</ContentPage>

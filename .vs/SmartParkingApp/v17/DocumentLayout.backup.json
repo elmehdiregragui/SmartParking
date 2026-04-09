@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\services\\spotstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\services\\spotstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\spotslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\spotslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\addspotpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\addspotpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\addspotpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\addspotpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\services\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\services\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\mappage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\mappage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\views\\spotslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\views\\spotslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\models\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\models\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\platforms\\android\\androidmanifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\platforms\\android\\androidmanifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\smartparkingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\smartparkingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|c:\\users\\hp\\source\\repos\\smartparkingapp\\smartparkingapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C9BE07-3E77-4F20-9DDA-EB9163FB5077}|SmartParkingApp\\SmartParkingApp.csproj|solutionrelative:smartparkingapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\62c639e65336bfa56619b4ceed55410c8ec5c5b24fc0582e115bdfd7c53b78c8\\App.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MapPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\MapPage.xaml.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\MapPage.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\MapPage.xaml.cs",
+              "RelativeToolTip": "SmartParkingApp\\Views\\MapPage.xaml.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAwwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:01:50.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpotsListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\SpotsListPage.xaml.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\SpotsListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\SpotsListPage.xaml.cs",
+              "RelativeToolTip": "SmartParkingApp\\Views\\SpotsListPage.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T05:59:06.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddSpotPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\AddSpotPage.xaml.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\AddSpotPage.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\AddSpotPage.xaml.cs",
+              "RelativeToolTip": "SmartParkingApp\\Views\\AddSpotPage.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:42:15.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddSpotPage.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\AddSpotPage.xaml",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\AddSpotPage.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\AddSpotPage.xaml",
+              "RelativeToolTip": "SmartParkingApp\\Views\\AddSpotPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwCAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T05:39:56.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpotStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Services\\SpotStorageService.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Services\\SpotStorageService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Services\\SpotStorageService.cs",
+              "RelativeToolTip": "SmartParkingApp\\Services\\SpotStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T04:41:53.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\App.xaml.cs",
+              "RelativeToolTip": "SmartParkingApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:02:54.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParkingService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Services\\ParkingService.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Services\\ParkingService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Services\\ParkingService.cs",
+              "RelativeToolTip": "SmartParkingApp\\Services\\ParkingService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:59:29.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MapPage.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\MapPage.xaml",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\MapPage.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\MapPage.xaml",
+              "RelativeToolTip": "SmartParkingApp\\Views\\MapPage.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwCYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T05:01:34.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpotsListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\SpotsListPage.xaml",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Views\\SpotsListPage.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Views\\SpotsListPage.xaml",
+              "RelativeToolTip": "SmartParkingApp\\Views\\SpotsListPage.xaml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-20T05:58:36.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ParkingSpot.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Models\\ParkingSpot.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Models\\ParkingSpot.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Models\\ParkingSpot.cs",
+              "RelativeToolTip": "SmartParkingApp\\Models\\ParkingSpot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:58:45.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "SmartParkingApp\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "SmartParkingApp\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-03-19T08:02:56.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\App.xaml",
+              "RelativeDocumentMoniker": "SmartParkingApp\\App.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\App.xaml",
+              "RelativeToolTip": "SmartParkingApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T05:02:44.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SmartParkingApp.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\SmartParkingApp.csproj",
+              "RelativeDocumentMoniker": "SmartParkingApp\\SmartParkingApp.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\SmartParkingApp.csproj",
+              "RelativeToolTip": "SmartParkingApp\\SmartParkingApp.csproj",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T05:13:26.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "SmartParkingApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartParkingApp\\SmartParkingApp\\MauiProgram.cs",
+              "RelativeToolTip": "SmartParkingApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:10:32.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\62c639e65336bfa56619b4ceed55410c8ec5c5b24fc0582e115bdfd7c53b78c8\\App.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\62c639e65336bfa56619b4ceed55410c8ec5c5b24fc0582e115bdfd7c53b78c8\\App.cs",
+              "ToolTip": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\62c639e65336bfa56619b4ceed55410c8ec5c5b24fc0582e115bdfd7c53b78c8\\App.cs [Lecture seule]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\62c639e65336bfa56619b4ceed55410c8ec5c5b24fc0582e115bdfd7c53b78c8\\App.cs [Lecture seule]",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAiwEkAAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:42:11.547Z",
+              "EditorCaption": " [Lecture seule]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

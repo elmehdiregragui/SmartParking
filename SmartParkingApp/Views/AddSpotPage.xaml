@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartParkingApp.Views.AddSpotPage"
+             Title="Signaler une place">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Signaler une place libre"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="LatitudeEntry"
+                   Placeholder="Entrer la latitude"
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="LongitudeEntry"
+                   Placeholder="Entrer la longitude"
+                   Keyboard="Numeric" />
+
+            <Button Text="Utiliser ma position actuelle"
+                    Clicked="OnUseLocationClicked"
+                    HeightRequest="50"/>
+
+            <Button Text="Enregistrer la place"
+                    Clicked="OnSaveSpotClicked"
+                    HeightRequest="50" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
